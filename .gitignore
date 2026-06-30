@@ -1,0 +1,6 @@
+.vs/
+*.zip
+VC-Frontend-clean-boilerplate/
+node_modules/
+.next/
+*.env
